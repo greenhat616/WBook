@@ -37,7 +37,7 @@
     "@tauri-apps/plugin-dialog": "2.8.4",
     "class-variance-authority": "0.7.1",
     "lit": "3.3.3",
-    "motion": "14.9.0",
+    "motion": "15.0.1",
     "react": "19.3.1",
     "react-dom": "19.3.1",
     "swr": "2.5.1",
