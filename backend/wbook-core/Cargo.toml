@@ -58,7 +58,7 @@ ab_glyph = "0.2.32"
 
 [target.'cfg(windows)'.dependencies]
 codepage = "0.1"
-windows-sys = { version = "0.61", features = ["Win32_Globalization"] }
+windows-sys = { version = "0.101", features = ["Win32_Globalization"] }
 
 [dev-dependencies]
 roxmltree = "0.21"
