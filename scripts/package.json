@@ -7,6 +7,6 @@
     "portable": "node src/portable.ts"
   },
   "dependencies": {
-    "fflate": "0.8.3"
+    "fflate": "0.8.4"
   }
 }
