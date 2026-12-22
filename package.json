@@ -95,7 +95,7 @@
     "qs": "6.17.1",
     "react-helmet": "6.1.0",
     "react-i18next": "17.1.0",
-    "sass": "1.107.1",
+    "sass": "2.3.0",
     "shikiji": "0.10.2",
     "stylelint": "17.16.0",
     "stylelint-config-html": "2.0.0",
